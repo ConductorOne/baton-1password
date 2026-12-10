@@ -67,7 +67,7 @@ Note that if you’re using a service account to run the connector, you can only
 	If using a user account:
 
 	```bash
-	go install github.com/conductorone/baton/cmd/baton@main
+	git clone --depth 1 https://github.com/ConductorOne/baton-sdk && (cd baton-sdk && go install ./cmd/baton)
     
 	BATON_ADDRESS=myaddress.1password.com
 	BATON_SECRET_KEY=Secret Key
@@ -79,7 +79,7 @@ Note that if you’re using a service account to run the connector, you can only
 
     If using a service account:
     ```bash
-    go install github.com/conductorone/baton/cmd/baton@main
+    git clone --depth 1 https://github.com/ConductorOne/baton-sdk && (cd baton-sdk && go install ./cmd/baton)
 
     BATON_ADDRESS=myaddress.1password.com
     BATON_AUTH_TYPE=service
