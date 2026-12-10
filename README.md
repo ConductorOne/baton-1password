@@ -2,7 +2,7 @@
 
 `baton-1password` is a connector for 1Password built using the [Baton SDK](https://github.com/conductorone/baton-sdk). It communicates with the 1Password CLI tool to sync data about account, users, groups and vaults.
 
-Check out [Baton](https://github.com/conductorone/baton) to learn more about the project in general.
+Check out [Baton](https://github.com/conductorone/baton-sdk) to learn more about the project in general.
 
 # Getting Started
 
@@ -42,7 +42,7 @@ baton resources
 ## source
 
 ```
-go install github.com/conductorone/baton/cmd/baton@main
+git clone --depth 1 https://github.com/ConductorOne/baton-sdk && (cd baton-sdk && go install ./cmd/baton)
 go install github.com/conductorone/baton-1password/cmd/baton-1password@main
 
 BATON_ADDRESS=myaddress.1password.com baton-1password
